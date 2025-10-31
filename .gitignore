@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Xero tokens (sensitive)
+xero_tokens.json
+
+# Output files
+matches.json
+association_results.json
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
